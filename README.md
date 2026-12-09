@@ -16,7 +16,7 @@ This is the `3.x` branch for Sulu 3.0. The `2.x` branch is the version for Sulu 
 ## Installation
 
 ```console
-composer require manuxi/sulu-bulk-actions-bundle:3.x-dev
+composer require manuxi/sulu-bulk-actions-bundle
 ```
 
 1. Register the bundle in `config/bundles.php`:

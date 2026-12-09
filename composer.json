@@ -4,6 +4,10 @@
     "type": "symfony-bundle",
     "homepage": "https://github.com/manuxi/SuluBulkActionsBundle",
     "license": "MIT",
+    "support": {
+        "issues": "https://github.com/manuxi/SuluBulkActionsBundle/issues",
+        "source": "https://github.com/manuxi/SuluBulkActionsBundle"
+    },
     "require": {
         "php": "^8.2",
         "sulu/sulu": "^3.0",
